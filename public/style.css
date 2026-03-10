@@ -1,0 +1,141 @@
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#1f1f1f,#3a3a3a);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.app{
+
+background:white;
+width:450px;
+padding:30px;
+border-radius:12px;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+
+}
+
+h1{
+
+text-align:center;
+margin-bottom:20px;
+color:#222;
+
+}
+
+input{
+
+width:100%;
+padding:10px;
+margin:5px 0;
+border:1px solid #ccc;
+border-radius:6px;
+
+}
+
+button{
+
+padding:10px;
+border:none;
+border-radius:6px;
+background:#ff7a18;
+color:white;
+cursor:pointer;
+font-weight:bold;
+
+}
+
+button:hover{
+
+background:#e66900;
+
+}
+
+/* input thêm task */
+
+.taskInput{
+
+display:flex;
+gap:10px;
+margin-bottom:15px;
+
+}
+
+.taskInput input{
+
+flex:1;
+
+}
+
+/* task */
+
+.task{
+
+background:#f3f4f6;
+padding:10px;
+margin-top:8px;
+border-radius:6px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.task span{
+
+flex:1;
+
+}
+
+/* task completed */
+
+.task.done span{
+
+text-decoration: line-through;
+color: gray;
+
+}
+
+
+
+/* action buttons */
+
+.task button{
+
+margin-left:5px;
+padding:6px 10px;
+font-size:12px;
+
+}
+
+.task button:nth-child(1){
+
+background:#16a34a;
+
+}
+
+.task button:nth-child(2){
+
+background:#f59e0b;
+
+}
+
+.task button:nth-child(3){
+
+background:#ef4444;
+
+}
+
+#title{
+    color: hotpink;
+}
