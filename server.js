@@ -1,18 +1,20 @@
-const express=require("express")
-const cors=require("cors")
+const express = require("express")
+const cors = require("cors")
 
-const authRoutes=require("./routes/auth")
-const taskRoutes=require("./routes/tasks")
+const authRoutes = require("./routes/auth")
+const taskRoutes = require("./routes/tasks")
 
-const app=express()
+const app = express()
 
 app.use(cors())
 app.use(express.json())
 app.use(express.static("public"))
 
-app.use("/api",authRoutes)
-app.use("/api",taskRoutes)
+app.use("/api", authRoutes)
+app.use("/api", taskRoutes)
 
-app.listen(3000,()=>{
- console.log("Server running http://localhost:3000")
+const PORT = process.env.PORT || 3000
+
+app.listen(PORT, () => {
+ console.log("Server running")
 })
